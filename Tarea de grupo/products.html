@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MarisTech</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-logo">
+        <img
+          src="images/logomarista.svg"
+          alt="MarisTech Logo"
+          width="24"
+          height="24"
+        />
+        MarisTech
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="products.html" class="active">Productos</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <header class="page-header">
+        <h1>TODOS LOS PRODUCTOS</h1>
+        <p>Explora nuestro catálogo completo de productos tecnológicos.</p>
+      </header>
+
+      <div class="filter-bar">
+        <button class="pill-btn active">Todos</button>
+        <button class="pill-btn">Portátiles</button>
+        <button class="pill-btn">Teléfonos</button>
+        <button class="pill-btn">Tabletas</button>
+        <button class="pill-btn">Accesorios</button>
+      </div>
+
+      <section class="section-white">
+        <div class="products-page-grid" id="products-grid">
+          <article class="product-card" data-category="laptop">
+            <img
+              src="images/macbook.jpg"
+              alt="Apple MacBook Pro 16 (M2 Pro)"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <span class="badge-new">NUEVO</span>
+              <h3>Apple MacBook Pro 16" (M2 Pro)</h3>
+              <p>
+                Procesador Apple M2 Pro, 16GB RAM, 1TB SSD, pantalla Liquid
+                Retina XDR de 16 pulgadas
+              </p>
+              <div class="product-price">L44,899</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="laptop">
+            <img
+              src="images/dellxps.jpg"
+              alt="Dell XPS 13"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <h3>Dell XPS 13</h3>
+              <p>
+                Ultrabook con Intel Evo, 13.4" FHD+ táctil, 16GB RAM y 512GB SSD
+              </p>
+              <div class="product-price">L27,699</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="laptop">
+            <img
+              src="images/zephirys.jpg"
+              alt="ASUS ROG Zephyrus G17"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <span class="badge-new">NUEVO</span>
+              <h3>ASUS ROG Zephyrus G17</h3>
+              <p>
+                Equipo gaming con AMD Ryzen 9, GPU NVIDIA RTX 4090, 32–64GB RAM
+                y pantalla 17" WQXGA de alta tasa de refresco
+              </p>
+              <div class="product-price">L76,099</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="phone">
+            <img
+              src="images/s24.png"
+              alt="Samsung Galaxy S24 Ultra"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <h3>Samsung Galaxy S24 Ultra</h3>
+              <p>
+                Smartphone con Snapdragon 8 Gen 3, sensor principal de 200MP,
+                batería ~5000mAh y sistema avanzado de cámaras para fotografía
+                profesional.
+              </p>
+              <div class="product-price">L34,599</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="phone">
+            <img
+              src="images/pixel8.jpg"
+              alt="Google Pixel 8"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <span class="badge-new">NUEVO</span>
+              <h3>Google Pixel 8</h3>
+              <p>
+                Tensor G3, Android puro, cámaras con procesamiento computacional
+                avanzado y actualizaciones directas de Google
+              </p>
+              <div class="product-price">L15,599</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="phone">
+            <img
+              src="images/opeplus12.jpg"
+              alt="OnePlus 12"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <h3>OnePlus 12</h3>
+              <p>
+                Snapdragon de última generación, carga rápida, y software
+                optimizado para fluidez y autonomía.
+              </p>
+              <div class="product-price">L20,799</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="images/ipad.jpg"
+              alt="Apple iPad Pro 12.9"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <span class="badge-new">NUEVO</span>
+              <h3>Apple iPad Pro 12.9" (M2)</h3>
+              <p>
+                iPad Pro con chip M2, pantalla Liquid Retina XDR de 12.9",*
+                soporte Apple Pencil y opciones de almacenamiento.
+              </p>
+              <div class="product-price">L25,899</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="images/taba.jpeg"
+              alt="Samsung Galaxy Tab A8"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <h3>Samsung Galaxy Tab A8</h3>
+              <p>
+                Tableta de 10.5" con 64GB expandible, batería de larga duración
+                y especificaciones pensadas para educación y consumo multimedia.
+              </p>
+              <div class="product-price">L10,399</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="images/sonywh1000.jpg"
+              alt="Sony WH-1000XM5"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <h3>Sony WH-1000XM5</h3>
+              <p>
+                Auriculares inalámbricos con cancelación activa de ruido líder
+                en su clase, hasta ~30-40 horas de autonomía y perfil de audio
+                equilibrado.
+              </p>
+              <div class="product-price">L6,899</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessory">
+            <img
+              src="images/keyboard.jpg"
+              alt="Keychron K8"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <span class="badge-new">NUEVO</span>
+              <h3>Keychron K8</h3>
+              <p>
+                Teclado mecánico compact 75% con switches Gateron opcionales,
+                retroiluminación RGB y conexión USB-C/Bluetooth.
+              </p>
+              <div class="product-price">L4,499</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessory">
+            <img
+              src="images/mouse.jpg"
+              alt="Razer DeathAdder V2"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <h3>Razer DeathAdder V2</h3>
+              <p>
+                Ratón ergonómico para gaming con sensor óptico de alta precisión
+                (hasta 20K DPI), switches mecánicos y diseño pensado.
+              </p>
+              <div class="product-price">L2,799</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessory">
+            <img
+              src="images/ultragear.jpg"
+              alt="LG UltraGear 27 4K"
+              width="400"
+              height="220"
+            />
+            <div class="product-card-body">
+              <h3>LG UltraGear 27" 4K (27GN950)</h3>
+              <p>
+                Monitor 27" 4K UHD, panel IPS de alta fidelidad, 144Hz y soporte
+                para G-Sync/FreeSync.
+              </p>
+              <div class="product-price">L18,999</div>
+              <a href="#" class="btn-primary">Añadir al carrito</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-yellow">
+        <h2 class="section-title-sm">¿No encuentras lo que buscas?</h2>
+        <p style="font-size: 18px; margin-bottom: 24px">
+          Contáctenos y le ayudaremos a encontrar el producto adecuado.
+        </p>
+        <a href="contact.html" class="btn-secondary">Contacte a MarisTech</a>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo"><span>M</span> MarisTech</div>
+          <p>
+            Su tienda de confianza en tecnología para Honduras. Portátiles,
+            teléfonos, tablets y accesorios.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Páginas</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="products.html">Productos</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="#">info@maristech.com</a></li>
+            <li><a href="#">+504 9999-9999</a></li>
+            <li><a href="#">Honduras, Comayagua, Comayagua</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>2026 MarisTech. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>

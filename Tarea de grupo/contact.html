@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MarisTech</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="nav-logo">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Mary's_monogram_(Marist_Brothers).svg"
+          alt="MarisTech Logo"
+          width="24"
+          height="24"
+        />
+        MarisTech
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="products.html">Productos</a></li>
+        <li><a href="contact.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <header class="page-header">
+        <h1>CONTÁCTENOS</h1>
+        <p>
+          Estamos a su disposición. Envíenos un mensaje o comuníquese por
+          teléfono.
+        </p>
+      </header>
+
+      <div class="contact-layout">
+        <div class="contact-info">
+          <h2>Póngase en contacto</h2>
+          <p>
+            ¿Tiene alguna consulta sobre un producto? ¿Desea realizar un pedido
+            mayor? Nuestro equipo está a su disposición de lunes a viernes, de
+            8:00 a 16:00.
+          </p>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"
+                />
+              </svg>
+            </div>
+            <div class="contact-detail-text">
+              <h4>Teléfono</h4>
+              <p>+504 9999-9999</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <div class="contact-detail-text">
+              <h4>Email</h4>
+              <p>info@maristech.com</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div class="contact-detail-text">
+              <h4>Dirección</h4>
+              <p>Honduras, Comayagua, Comayagua</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <div class="contact-detail-text">
+              <h4>Horario de atención</h4>
+              <p>Lunes - Viernes: 8:00 a 16:00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-section">
+          <h2>ENVIAR MENSAJE</h2>
+          <form
+            id="contact-form"
+            action="mailto:info@maristech.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <div class="form-group">
+              <label for="name">Nombre completo</label>
+              <div
+                id="form-success"
+                style="
+                  display: none;
+                  margin-top: 20px;
+                  padding: 16px;
+                  background-color: #ffed00;
+                  color: #000000;
+                  border-radius: 2px;
+                  font-weight: 700;
+                "
+              >
+                Mensaje enviado. Nos comunicaremos con usted a la brevedad.
+              </div>
+              <input
+                type="email"
+                id="name"
+                name="name"
+                placeholder="tu@correo.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="subject">Asunto</label>
+              <select id="subject" name="subject">
+                <option value="">Selecciona un asunto...</option>
+                <option value="product">Pregunta sobre producto</option>
+                <option value="order">Problema con pedido</option>
+                <option value="warranty">Garantía</option>
+                <option value="other">Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Escribe tu mensaje aquí..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Enviar mensaje</button>
+          </form>
+          <div
+            id="form-success"
+            style="
+              display: none;
+              margin-top: 20px;
+              padding: 16px;
+              background-color: #ffed00;
+              color: #000000;
+              border-radius: 2px;
+              font-weight: 700;
+            "
+          >
+            Mensaje enviado! Nos pondremos en contacto contigo pronto.
+          </div>
+        </div>
+      </div>
+
+      <hr class="divider" />
+
+      <section class="section-white">
+        <h2 class="section-title-sm">Preguntas frecuentes</h2>
+        <div
+          style="
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            margin-top: 8px;
+          "
+        >
+          <div>
+            <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 8px">
+              ¿Ofrecen envío gratis?
+            </h3>
+            <p style="font-size: 16px; color: #333333; line-height: 1.4">
+              Sí. Envío gratuito en todos los pedidos superiores a L1,330. Los
+              pedidos por debajo de L1,330 tienen una tarifa fija de L160.
+            </p>
+          </div>
+          <div>
+            <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 8px">
+              ¿Cuál es su política de devoluciones?
+            </h3>
+            <p style="font-size: 16px; color: #333333; line-height: 1.4">
+              Aceptamos devoluciones dentro de los 30 días posteriores a la
+              compra. Los artículos deben estar en su estado original con todos
+              los accesorios.
+            </p>
+          </div>
+          <div>
+            <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 8px">
+              ¿Los productos incluyen garantía?
+            </h3>
+            <p style="font-size: 16px; color: #333333; line-height: 1.4">
+              Todos los productos incluyen una garantía mínima de 1 año. La
+              mayoría de portátiles y teléfonos cuentan con 2 años de garantía.
+            </p>
+          </div>
+          <div>
+            <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 8px">
+              ¿Puedo rastrear mi pedido?
+            </h3>
+            <p style="font-size: 16px; color: #333333; line-height: 1.4">
+              Sí, una vez que tu pedido se envíe recibirás un número de
+              seguimiento por correo electrónico para seguir tu paquete.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo"><span>M</span> MarisTech</div>
+          <p>
+            Su tienda de confianza en tecnología para Honduras. Portátiles,
+            teléfonos, tablets y accesorios.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Páginas</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="products.html">Productos</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="#">info@maristech.com</a></li>
+            <li><a href="#">+504 9999-9999</a></li>
+            <li><a href="#">Honduras, Comayagua, Comayagua</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>2026 MarisTech. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
